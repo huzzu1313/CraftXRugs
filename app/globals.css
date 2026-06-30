@@ -24,3 +24,38 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* --- MARKDOWN TABLE STYLING --- */
+.markdown-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 0.9em;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.markdown-table thead tr {
+  background-color: #1c1917; /* Black Header */
+  color: #ffffff;
+  text-align: left;
+  font-weight: bold;
+}
+
+.markdown-table th, 
+.markdown-table td {
+  padding: 12px 15px;
+  border: 1px solid #e5e7eb;
+}
+
+.markdown-table tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+
+.markdown-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+.markdown-table tbody tr:last-of-type {
+  border-bottom: 2px solid #1c1917;
+}
